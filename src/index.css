@@ -1,0 +1,28 @@
+/* 1. Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. Set up del root */
+html {
+  font-size: 16px; /* base para REM */
+  scroll-behavior: smooth;
+}
+
+/* 3. Estilos del body */
+body {
+  font-family: system-ui, sans-serif;
+  color: #222;
+  background-color: #fafafa;
+  line-height: 1;
+}
+
+p{
+    font-size: 12px;
+}
+
+i {
+    font-size: 14px;
+}
